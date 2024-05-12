@@ -5,7 +5,7 @@
 
 - 문제
   - [프로그래머스 해시](https://school.programmers.co.kr/learn/courses/30/parts/12077)
-  - [프로그래머스 해시/큐](https://school.programmers.co.kr/learn/courses/30/parts/12081)
+  - [프로그래머스 스택/큐](https://school.programmers.co.kr/learn/courses/30/parts/12081)
 
 - 과제
   - 문제 풀고 깃허브에 코드 푸쉬
