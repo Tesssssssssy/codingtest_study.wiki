@@ -32,7 +32,14 @@
 <br>
 
 > 백송연
-
+> #### 힙
+> - [더 맵게](https://xoxoxoxox.tistory.com/211)
+> - [디스크 컨트롤러](https://xoxoxoxox.tistory.com/212)
+> - 이중우선순위큐 <br><br>
+> #### 정렬
+> - [K번째수](https://xoxoxoxox.tistory.com/213)
+> - [가장 큰 수](https://xoxoxoxox.tistory.com/214)
+> - H-Index
 <br>
 
 > 홍현주
