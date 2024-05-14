@@ -19,7 +19,9 @@
 > #### 힙
 > - [더 맵게](https://velog.io/@ewoo97/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%ED%9E%99Heap-%EB%8D%94-%EB%A7%B5%EA%B2%8C-Java)
 > - [디스크 컨트롤러](https://velog.io/@ewoo97/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%ED%9E%99Heap-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC-Java)
-> - 이중우선순위큐 <br><br>
+> - [이중우선순위큐](https://xoxoxoxox.tistory.com/216) 
+<br><br>
+
 > #### 정렬
 > - K번째수
 > - 가장 큰 수
